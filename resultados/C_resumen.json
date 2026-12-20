@@ -1,0 +1,19 @@
+{
+  "primeros_100": -21.3675,
+  "ultimos_100": -13.47,
+  "sin_penalizacion": {
+    "costo_medio": 39.776,
+    "faltantes_medios": 19.888,
+    "servicio_pct": 0.0
+  },
+  "fijo_4": {
+    "costo_medio": 19.851,
+    "faltantes_medios": 0.01,
+    "servicio_pct": 99.94971842316976
+  },
+  "aprendido": {
+    "costo_medio": 13.032,
+    "faltantes_medios": 0.364,
+    "servicio_pct": 98.16975060337893
+  }
+}

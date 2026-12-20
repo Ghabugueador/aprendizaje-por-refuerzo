@@ -1,0 +1,21 @@
+{
+  "roto": {
+    "media": 9.35,
+    "maxima": 11.0,
+    "minima": 8.0,
+    "n": 20
+  },
+  "corregido": {
+    "media": 87.45,
+    "maxima": 140.0,
+    "minima": 62.0,
+    "n": 20
+  },
+  "hito": 354,
+  "epsilon_hito": 0.41329032495392853,
+  "mm_hito": 50.64,
+  "ultimos_100": [
+    9.41,
+    108.46
+  ]
+}

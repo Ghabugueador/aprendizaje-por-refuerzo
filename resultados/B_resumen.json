@@ -1,0 +1,21 @@
+{
+  "azar": [
+    -200,
+    -200,
+    -200,
+    -200,
+    -200
+  ],
+  "metas_azar": 0,
+  "primera_meta": 1264,
+  "primeros_100": -200.0,
+  "ultimos_100": -153.58,
+  "metas_ultimos_100": 100,
+  "evaluacion": {
+    "media": -154.99,
+    "maxima": -143,
+    "minima": -200,
+    "n": 100
+  },
+  "metas_prueba": 99
+}
